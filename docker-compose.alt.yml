@@ -1,0 +1,5 @@
+services:
+  web:
+    image: httpd:alpine
+    ports:
+      - "8889:80"
